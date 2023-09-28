@@ -1,5 +1,8 @@
 # Welcome to the identity-trust wiki!
 
+This page is intended to collect valuable information revolving around the IATP specification. While the specifications are the principal topic of this wiki, and most of the information here will likely revolve around that, we understand that there might be questions "left and right". 
+
+
 ## FAQ
 
 ### Can I serve multiple connectors with one CredentialService ("wallet")?
