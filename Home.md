@@ -5,6 +5,10 @@ This page is intended to collect valuable information revolving around the IATP 
 
 ## FAQ
 
+### What is "IATP"?
+
+IATP = Identity And Trust Protocols. It's the name of the specification.
+
 ### Can I serve multiple connectors with one CredentialService ("wallet")?
 
 Yes, this is possible. While the IATP specification doesn't explicitly state anything about that, it is a key aspect of a _decentralized_ infrastructure.
